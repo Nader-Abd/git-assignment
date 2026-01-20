@@ -1,3 +1,4 @@
 nader abu amra
 This line was added later.
+This change is for git diff.
 
